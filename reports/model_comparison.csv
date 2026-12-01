@@ -1,0 +1,6 @@
+Model,CV_AUC,Accuracy,Precision,Recall,F1,ROC_AUC
+Baseline (Dummy),0.5,0.82,0.0,0.0,0.0,0.5
+Logistic Regression,0.839,0.774,0.429,0.76,0.548,0.856
+Decision Tree,0.78,0.756,0.399,0.701,0.509,0.79
+Random Forest,0.822,0.812,0.484,0.615,0.541,0.829
+Gradient Boosting,0.827,0.858,0.74,0.326,0.453,0.841

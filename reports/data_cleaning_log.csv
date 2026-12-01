@@ -1,0 +1,10 @@
+Column,Issue,Count,Action
+OnlineBackup,Missing,7,InternetService=No म्हणून 'No internet service' भरले
+Churn,Encoding,8000,"Yes=1, No=0"
+OnlineBackup,Missing (उरलेले),55,Train split नंतर pipeline मध्ये भरणार (leakage टाळायला)
+AvgMonthlyDataUsageGB,Missing (उरलेले),101,Train split नंतर pipeline मध्ये भरणार (leakage टाळायला)
+SatisfactionScore,Missing (उरलेले),202,Train split नंतर pipeline मध्ये भरणार (leakage टाळायला)
+DaysSinceLastContact,Missing (उरलेले),99,Train split नंतर pipeline मध्ये भरणार (leakage टाळायला)
+MonthlyCharges/Data/Calls,Outliers,-,"खरे business values वाटतात, काढले नाहीत"
+Gender,Category,175,"'Non-binary' category ठेवली, काढली नाही"
+All,Duplicates,0,Duplicate rows नाहीत

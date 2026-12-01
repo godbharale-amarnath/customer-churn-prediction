@@ -1,0 +1,9 @@
+Feature,Mean_Churned,Mean_Stayed,p_value,Significant
+TenureMonths,23.25,30.23,1.357680143210633e-43,True
+MonthlyCharges,88.09,84.07,5.006390604914027e-10,True
+TotalCharges,2053.23,2542.01,9.494412342457246e-26,True
+AvgMonthlyDataUsageGB,43.61,41.74,0.06309848110354416,False
+AvgMonthlyCalls,86.55,86.36,0.7010099424940038,False
+DaysSinceLastContact,27.78,27.98,0.7378764925132293,False
+SupportCallsLast90Days,0.9,0.56,3.002527867935472e-37,True
+SatisfactionScore,2.84,3.57,2.965431536431782e-135,True

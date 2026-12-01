@@ -1,0 +1,4 @@
+Model,Before_CV_AUC,After_CV_AUC,Best_Params
+Random Forest,0.822,0.822,"{'n_estimators': 200, 'min_samples_leaf': 20, 'max_features': 'sqrt', 'max_depth': None}"
+Gradient Boosting,0.827,0.833,"{'subsample': 0.7, 'n_estimators': 300, 'min_samples_leaf': 40, 'max_depth': 2, 'learning_rate': 0.03}"
+Logistic Regression,0.839,0.839,{'C': 0.1}

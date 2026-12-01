@@ -1,0 +1,52 @@
+{
+ "best_model": "Logistic Regression",
+ "threshold": 0.6198404350491438,
+ "metrics": {
+  "Threshold": 0.62,
+  "Accuracy": 0.84,
+  "Precision": 0.5467836257309941,
+  "Recall": 0.6493055555555556,
+  "F1": 0.5936507936507937
+ },
+ "confusion": [
+  [
+   1157,
+   155
+  ],
+  [
+   101,
+   187
+  ]
+ ],
+ "baseline_accuracy": 0.82,
+ "top_features": {
+  "ContractType": 0.1187,
+  "SatisfactionScore": 0.0869,
+  "ComplaintRaised": 0.0215,
+  "SupportCallsLast90Days": 0.0178,
+  "TenureMonths": 0.0109,
+  "PaymentMethod": 0.0083,
+  "MonthlyCharges": 0.0069,
+  "TechSupport": 0.0041
+ },
+ "lift": [
+  {
+   "Targeted customers": "Top 10%",
+   "Churners captured %": 39.2,
+   "Churn rate in group %": 70.6,
+   "Lift (x)": 3.92
+  },
+  {
+   "Targeted customers": "Top 20%",
+   "Churners captured %": 61.8,
+   "Churn rate in group %": 55.6,
+   "Lift (x)": 3.09
+  },
+  {
+   "Targeted customers": "Top 30%",
+   "Churners captured %": 72.9,
+   "Churn rate in group %": 43.8,
+   "Lift (x)": 2.43
+  }
+ ]
+}
