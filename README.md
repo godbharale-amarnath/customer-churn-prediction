@@ -30,3 +30,6 @@ Problem definition -> data understanding -> cleaning -> EDA -> statistical tests
 
 ## Notes
 Imputation, scaling and encoding are fit on training data only, inside a Pipeline, to avoid leakage. The data is synthetic, so conclusions are about association, not causation.
+
+## Author
+Amarnath Godbharale
